@@ -6,15 +6,7 @@
 
 LIFT supports learners in revising their own writing through iterative planning, feedback, and replanning. A Coordinator identifies revision goals, a Feedback agent turns them into actionable tasks, and a shared profile tracks the draft and revision history.
 
-```mermaid
-flowchart LR
-    D["Writing prompt and draft"] --> C["Coordinator"]
-    C -->|"Revision plan"| P["Shared profile"]
-    P --> F["Feedback Agent"]
-    F -->|"Revision tasks"| L["Learner"]
-    L -->|"Revised draft"| C
-    C -->|"Review and updated plan"| P
-```
+![LIFT overview: Coordinator planning and review, Feedback generation, learner revision, and updates to the shared profile](docs/figures/figure-1-overview.png)
 
 ## Draft-Adaptive Initial Planning
 
