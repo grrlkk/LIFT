@@ -1,0 +1,13 @@
+{
+  "scenario_labels": [
+    "A",
+    "B",
+    "C"
+  ],
+  "expected_outcomes": [
+    "completed",
+    "completed",
+    "awaiting_revision"
+  ],
+  "partial_condition": "C omits linkage"
+}

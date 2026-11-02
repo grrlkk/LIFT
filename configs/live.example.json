@@ -1,0 +1,8 @@
+{
+  "backend": "live_llm",
+  "tools": "unavailable",
+  "model": "gpt-6-luna",
+  "max_turns": 4,
+  "max_calls": 40,
+  "budget_usd": 0.5
+}

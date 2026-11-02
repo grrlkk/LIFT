@@ -1,0 +1,58 @@
+condition: incremental
+use_memory: true
+memory_view: brief
+diag_unit: both
+delta_mode: prev
+reviser_input: prev_plus_x
+k_issues: 4
+weak_rubrics: 2
+llm:
+  agent:
+    provider: openai
+    model: gpt-6-luna
+    temperature: 0
+    reasoning_effort: none
+    max_output_tokens: 8192
+    timeout_s: 180
+  judge:
+    provider: anthropic
+    model: claude-sonnet-5-5
+    temperature: null
+    thinking_mode: between_tools
+    reasoning_effort: low
+    max_output_tokens: 2048
+    timeout_s: 180
+  env_file: .env
+data:
+  min_paras: 3
+  max_paras: 6
+  n_essays: 5
+  mock_input: tests/fixtures/mock_essays.jsonl
+  seed: 42
+  split_output: data/splits
+scorer:
+  package_path: ../essay_scoring_llm
+  backend: verak.v3.score.kanana.KananaScorer
+  repository_path: ../FEAK-Agent
+  source_config: ../FEAK-Agent/verak/v3/config.yaml
+  cache_dir: .cache/scorer
+  metadata_dir: null
+features:
+  package_path: ../essay_scoring_llm
+  entrypoint: essay_scoring_llm.feak_feature.extract_features
+  env_file: .env
+  timeout_s: 300
+  gpu: 1
+kb:
+  features: data/kb/features.jsonl
+  feature_key_map: configs/feature_key_map.yaml
+paths:
+  prompts: prompts
+  runs: runs
+  cache: .cache/llm
+  contracts: configs/contracts.yaml
+  rubric_diag_map: configs/rubric_diag_map.yaml
+  rubric_unit_map: configs/rubric_unit_map.yaml
+  evaluation_policy: configs/evaluation_policy.yaml
+role_workflow: values_v1
+internal_kanana_n: 32

@@ -1,0 +1,100 @@
+{
+  "note": "Shared utilities extracted from the author\u2019s local projects; imports and path defaults adapted for LIFT.",
+  "files": [
+    {
+      "source": "para_agent/src/para_agent/__init__.py",
+      "destination": "writing_feedback/_compat/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "para_agent/src/para_agent/schema.py",
+      "destination": "writing_feedback/_compat/schema.py",
+      "original_sha256": "72b70a4ca26699d1b176590f20f19605dd25d9e15a3740386b753fd94ef17025"
+    },
+    {
+      "source": "para_agent/src/para_agent/config.py",
+      "destination": "writing_feedback/_compat/config.py",
+      "original_sha256": "d3d072a93f33b1441b6c88403d0866aa2bf83bdcbd6ee61fb65e6e2355ab75d0"
+    },
+    {
+      "source": "para_agent/src/para_agent/text.py",
+      "destination": "writing_feedback/_compat/text.py",
+      "original_sha256": "d65d62acfaad931543ea25d6e42322cab9748c35cb9cde581a7c8c00c930070b"
+    },
+    {
+      "source": "para_agent/src/para_agent/anonymization.py",
+      "destination": "writing_feedback/_compat/anonymization.py",
+      "original_sha256": "116c89a72945a0810ef5db9aa74db55261a46c9044dc24d7e62c0bd1df22035c"
+    },
+    {
+      "source": "para_agent/src/para_agent/artifacts.py",
+      "destination": "writing_feedback/_compat/artifacts.py",
+      "original_sha256": "0c1ada5da6318b793ab7420c5f97369a399fb9f7a07bafce36bc63388829c647"
+    },
+    {
+      "source": "para_agent/src/para_agent/llm/__init__.py",
+      "destination": "writing_feedback/_compat/llm/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "para_agent/src/para_agent/llm/errors.py",
+      "destination": "writing_feedback/_compat/llm/errors.py",
+      "original_sha256": "20a1dbdfeaf4dd2fda4a6aff89408f2e372eb74cb5575ef9f1b28b2fb6527638"
+    },
+    {
+      "source": "para_agent/src/para_agent/llm/openai_transport.py",
+      "destination": "writing_feedback/_compat/llm/openai_transport.py",
+      "original_sha256": "3ef6f9025558858f28f2148596283fd0cf5f788dd7191bad4de10d0ce23c78a1"
+    },
+    {
+      "source": "para_agent/src/para_agent/llm/anthropic_transport.py",
+      "destination": "writing_feedback/_compat/llm/anthropic_transport.py",
+      "original_sha256": "fb068de61011477b5cf9da500e9cd198431eaea0d9c95cfd3c0784a5815e0873"
+    },
+    {
+      "source": "para_agent/src/para_agent/eval/__init__.py",
+      "destination": "writing_feedback/_compat/eval/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "para_agent/src/para_agent/eval/costs.py",
+      "destination": "writing_feedback/_compat/eval/costs.py",
+      "original_sha256": "616d8d5d8fab7f27e35b608501248d3026d4fd9f5606ed66464b6f5efdb792ac"
+    },
+    {
+      "source": "para_agent/src/para_agent/data/__init__.py",
+      "destination": "writing_feedback/_compat/data/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "para_agent/src/para_agent/data/loader.py",
+      "destination": "writing_feedback/_compat/data/loader.py",
+      "original_sha256": "207c760bc2a5d230722860eaf77b3ea40685e7d5a61db517666d4ac3bfc925ce"
+    },
+    {
+      "source": "para_agent/src/para_agent/diagnose/__init__.py",
+      "destination": "writing_feedback/_compat/diagnose/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "para_agent/src/para_agent/diagnose/scorer_adapter.py",
+      "destination": "writing_feedback/_compat/diagnose/scorer_adapter.py",
+      "original_sha256": "8aa93ff5d470a244a6524fc60504118c12f5fb191285ce187ca3e5cff8f6ea60"
+    },
+    {
+      "source": "para_agent/src/para_agent/diagnose/contracts.py",
+      "destination": "writing_feedback/_compat/diagnose/contracts.py",
+      "original_sha256": "0f30201f9133f44ed039363a63188ae049db0e60ae510c255eeb87161f63cc4f"
+    },
+    {
+      "source": "FEAK-Agent/staged_feedback/src/staged_feedback/observations.py",
+      "destination": "writing_feedback/_compat/observations.py",
+      "original_sha256": "2dea0e4787c3d55d3c8b0d4651dcf1615d51e43e926d960d0ecf21640803f4ef"
+    },
+    {
+      "source": "para_agent/src/para_agent/diagnose/scorer_metadata.py",
+      "destination": "writing_feedback/_compat/diagnose/scorer_metadata.py",
+      "original_sha256": "4863e210afc03cf19c690a7be3315dff244085bfa59d52dbb6ba356245b1d829"
+    }
+  ]
+}

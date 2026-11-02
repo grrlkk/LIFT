@@ -1,0 +1,408 @@
+{
+  "input": {
+    "sample_id": "synthetic_B",
+    "question": "학교의 일회용품 사용을 줄이기 위한 방안을 제안하고 그 이유를 설명하시오.",
+    "essay": "학교 행사 때 일회용품을 줄이는 방법을 생각해 보았다. 나는 개인 컵을 가져오는 방법이 좋다고 생각한다.\n\n지난 축제에서 나는 친구와 함께 음료를 마셨다. 종이컵을 한 번 썼고, 행사가 끝난 뒤 쓰레기통에는 종이컵이 많았다.\n\n개인 컵을 씻을 수 있는 곳을 마련하면 다음 행사에도 쓸 수 있다. 씻는 일은 각자 맡으면 된다.\n\n이 방법을 우리 학교에서 실천 할수 있다.",
+    "rubric_path": null,
+    "source": {
+      "data_origin": "synthetic",
+      "reference": "author-written fixture"
+    }
+  },
+  "calls": [
+    {
+      "role": "controller_initial",
+      "response": {
+        "requirements": [
+          {
+            "id": "R1",
+            "text": "제안과 이유를 설명한다",
+            "source_type": "question_explicit",
+            "source_quote": "방안을 제안하고 그 이유를 설명하시오.",
+            "source_reference": null,
+            "satisfaction": "unmet",
+            "evidence": [
+              {
+                "kind": "quote",
+                "document_version": 0,
+                "quote": "학교 행사 때 일회용품을 줄이는 방법을 생각해 보았다. 나는 개인 컵을 가져오는 방법이 좋다고 생각한다.",
+                "explanation": "원문의 확인 가능한 근거",
+                "scope": null
+              }
+            ]
+          }
+        ],
+        "support_profile": {
+          "explanation_style": "짧은 행동 중심 설명",
+          "preferred_scaffold": "direct_task",
+          "evidence": [
+            {
+              "kind": "quote",
+              "document_version": 0,
+              "quote": "학교 행사 때 일회용품을 줄이는 방법을 생각해 보았다. 나는 개인 컵을 가져오는 방법이 좋다고 생각한다.",
+              "explanation": "원문의 확인 가능한 근거",
+              "scope": null
+            }
+          ],
+          "uncertainty": "학년과 학생 의도는 추정하지 않음"
+        },
+        "strategy": {
+          "focus": [
+            "I_link"
+          ],
+          "stage": "macro",
+          "max_items": 2,
+          "effort_budget": 3,
+          "scaffold": "direct_task",
+          "max_turns": 4,
+          "remaining_turns": 4,
+          "plan_version": 1,
+          "decision_reason": "중요한 목표와 과제 부담을 먼저 살핀다."
+        },
+        "issues": [
+          {
+            "id": "I_link",
+            "title": "축제 경험과 개인 컵 제안의 관계를 설명한다",
+            "category": "macro",
+            "document_version": 0,
+            "anchors": [
+              {
+                "document_version": 0,
+                "start": 60,
+                "end": 125,
+                "quote": "지난 축제에서 나는 친구와 함께 음료를 마셨다. 종이컵을 한 번 썼고, 행사가 끝난 뒤 쓰레기통에는 종이컵이 많았다."
+              }
+            ],
+            "evidence": [
+              {
+                "kind": "quote",
+                "document_version": 0,
+                "quote": "지난 축제에서 나는 친구와 함께 음료를 마셨다. 종이컵을 한 번 썼고, 행사가 끝난 뒤 쓰레기통에는 종이컵이 많았다.",
+                "explanation": "원문의 확인 가능한 근거",
+                "scope": null
+              }
+            ],
+            "target_outcome": "축제 경험과 개인 컵 제안의 관계를 설명한다",
+            "requirement_ids": [
+              "R1"
+            ],
+            "rubric_ids": [],
+            "severity": 3,
+            "effort": 2,
+            "depends_on": [],
+            "requires_student_input": false,
+            "status": "open",
+            "restructure": false,
+            "full_document_scope": false
+          },
+          {
+            "id": "I_space",
+            "title": "할 수의 띄어쓰기를 바로잡는다",
+            "category": "micro",
+            "document_version": 0,
+            "anchors": [
+              {
+                "document_version": 0,
+                "start": 183,
+                "end": 206,
+                "quote": "이 방법을 우리 학교에서 실천 할수 있다."
+              }
+            ],
+            "evidence": [
+              {
+                "kind": "quote",
+                "document_version": 0,
+                "quote": "이 방법을 우리 학교에서 실천 할수 있다.",
+                "explanation": "원문의 확인 가능한 근거",
+                "scope": null
+              }
+            ],
+            "target_outcome": "할 수의 띄어쓰기를 바로잡는다",
+            "requirement_ids": [],
+            "rubric_ids": [],
+            "severity": 1,
+            "effort": 1,
+            "depends_on": [
+              "I_link"
+            ],
+            "requires_student_input": false,
+            "status": "open",
+            "restructure": false,
+            "full_document_scope": false
+          }
+        ],
+        "strengths": [
+          {
+            "kind": "quote",
+            "document_version": 0,
+            "quote": "학교 행사 때 일회용품을 줄이는 방법을 생각해 보았다. 나는 개인 컵을 가져오는 방법이 좋다고 생각한다.",
+            "explanation": "스스로 제안을 적었다",
+            "scope": null
+          }
+        ],
+        "reason": "fixture로 만든 초기 판단; 실제 LLM 평가 아님"
+      }
+    },
+    {
+      "role": "feedback_propose",
+      "response": {
+        "new_issues": [],
+        "candidates": [
+          {
+            "candidate_id": "c1",
+            "issue_ids": [
+              "I_link"
+            ],
+            "action": "현재 글의 내용으로 목표를 해결한다",
+            "response_kind": "revision",
+            "target_outcome": "사례가 제안을 뒷받침하는 이유를 표현한다",
+            "allowed_spans": [
+              {
+                "document_version": 0,
+                "start": 60,
+                "end": 125,
+                "quote": "지난 축제에서 나는 친구와 함께 음료를 마셨다. 종이컵을 한 번 썼고, 행사가 끝난 뒤 쓰레기통에는 종이컵이 많았다."
+              }
+            ],
+            "support_type": "direct_task",
+            "estimated_effort": 2
+          },
+          {
+            "candidate_id": "c2",
+            "issue_ids": [
+              "I_space"
+            ],
+            "action": "현재 글의 내용으로 목표를 해결한다",
+            "response_kind": "revision",
+            "target_outcome": "띄어쓰기를 바로잡는다",
+            "allowed_spans": [
+              {
+                "document_version": 0,
+                "start": 183,
+                "end": 206,
+                "quote": "이 방법을 우리 학교에서 실천 할수 있다."
+              }
+            ],
+            "support_type": "direct_task",
+            "estimated_effort": 1
+          }
+        ],
+        "anchor_updates": []
+      }
+    },
+    {
+      "role": "feedback_render",
+      "response": {
+        "items": [
+          {
+            "candidate_id": "c1",
+            "student_message": "축제에서 본 종이컵 쓰레기를 개인 컵 제안과 연결해 보세요. 같은 컵을 다시 쓰면 무엇이 달라지는지 한 문장 덧붙여 보세요."
+          }
+        ]
+      }
+    },
+    {
+      "role": "controller_review",
+      "response": {
+        "assessments": [
+          {
+            "task_id": "t001-01",
+            "uptake": "applied",
+            "outcome": "resolved",
+            "before_evidence": [
+              {
+                "kind": "quote",
+                "document_version": 0,
+                "quote": "지난 축제에서 나는 친구와 함께 음료를 마셨다. 종이컵을 한 번 썼고, 행사가 끝난 뒤 쓰레기통에는 종이컵이 많았다.",
+                "explanation": "원문의 확인 가능한 근거",
+                "scope": null
+              }
+            ],
+            "after_evidence": [
+              {
+                "kind": "quote",
+                "document_version": 1,
+                "quote": "지난 축제에서 나는 친구와 함께 음료를 마셨다. 종이컵을 한 번 썼고, 행사가 끝난 뒤 쓰레기통에는 종이컵이 많았다. 같은 컵을 다시 쓰면 한 번 쓰고 버리는 컵이 줄어들기 때문에 개인 컵을 가져오자는 것이다.",
+                "explanation": "목표 반영을 확인하고 다음 이슈로 진행한다",
+                "scope": null
+              }
+            ],
+            "meaning_or_authorship_concern": null,
+            "reason": "목표 반영을 확인하고 다음 이슈로 진행한다"
+          }
+        ],
+        "issue_updates": [
+          {
+            "issue_id": "I_link",
+            "status": "resolved",
+            "evidence": [
+              {
+                "kind": "quote",
+                "document_version": 1,
+                "quote": "지난 축제에서 나는 친구와 함께 음료를 마셨다. 종이컵을 한 번 썼고, 행사가 끝난 뒤 쓰레기통에는 종이컵이 많았다. 같은 컵을 다시 쓰면 한 번 쓰고 버리는 컵이 줄어들기 때문에 개인 컵을 가져오자는 것이다.",
+                "explanation": "전후 근거에 따라 상태를 갱신한다",
+                "scope": null
+              }
+            ],
+            "reason": "전후 근거에 따라 상태를 갱신한다",
+            "anchors": [
+              {
+                "document_version": 1,
+                "start": 60,
+                "end": 177,
+                "quote": "지난 축제에서 나는 친구와 함께 음료를 마셨다. 종이컵을 한 번 썼고, 행사가 끝난 뒤 쓰레기통에는 종이컵이 많았다. 같은 컵을 다시 쓰면 한 번 쓰고 버리는 컵이 줄어들기 때문에 개인 컵을 가져오자는 것이다."
+              }
+            ]
+          }
+        ],
+        "requirement_updates": [
+          {
+            "requirement_id": "R1",
+            "satisfaction": "met",
+            "evidence": [
+              {
+                "kind": "quote",
+                "document_version": 1,
+                "quote": "지난 축제에서 나는 친구와 함께 음료를 마셨다. 종이컵을 한 번 썼고, 행사가 끝난 뒤 쓰레기통에는 종이컵이 많았다. 같은 컵을 다시 쓰면 한 번 쓰고 버리는 컵이 줄어들기 때문에 개인 컵을 가져오자는 것이다.",
+                "explanation": "원문의 확인 가능한 근거",
+                "scope": null
+              }
+            ]
+          }
+        ],
+        "new_or_remaining_issues": [],
+        "reconsideration": [],
+        "next_action": "continue",
+        "next_strategy_delta": {
+          "focus": [
+            "I_space"
+          ],
+          "stage": "micro",
+          "max_items": 1,
+          "effort_budget": 2,
+          "scaffold": "direct_task",
+          "remaining_turns": 2
+        },
+        "reason": "목표 반영을 확인하고 다음 이슈로 진행한다",
+        "stop_reason": null
+      }
+    },
+    {
+      "role": "feedback_propose",
+      "response": {
+        "new_issues": [],
+        "candidates": [
+          {
+            "candidate_id": "c3",
+            "issue_ids": [
+              "I_space"
+            ],
+            "action": "현재 글의 내용으로 목표를 해결한다",
+            "response_kind": "revision",
+            "target_outcome": "띄어쓰기를 바로잡는다",
+            "allowed_spans": [
+              {
+                "document_version": 1,
+                "start": 235,
+                "end": 258,
+                "quote": "이 방법을 우리 학교에서 실천 할수 있다."
+              }
+            ],
+            "support_type": "direct_task",
+            "estimated_effort": 1
+          }
+        ],
+        "anchor_updates": []
+      }
+    },
+    {
+      "role": "feedback_render",
+      "response": {
+        "items": [
+          {
+            "candidate_id": "c3",
+            "student_message": "마지막 문장의 “할수”를 “할 수”로 띄어 써 보세요."
+          }
+        ]
+      }
+    },
+    {
+      "role": "controller_review",
+      "response": {
+        "assessments": [
+          {
+            "task_id": "t002-01",
+            "uptake": "applied",
+            "outcome": "resolved",
+            "before_evidence": [
+              {
+                "kind": "quote",
+                "document_version": 1,
+                "quote": "이 방법을 우리 학교에서 실천 할수 있다.",
+                "explanation": "원문의 확인 가능한 근거",
+                "scope": null
+              }
+            ],
+            "after_evidence": [
+              {
+                "kind": "quote",
+                "document_version": 2,
+                "quote": "이 방법을 우리 학교에서 실천 할 수 있다.",
+                "explanation": "목표 반영을 확인하고 다음 이슈로 진행한다",
+                "scope": null
+              }
+            ],
+            "meaning_or_authorship_concern": null,
+            "reason": "목표 반영을 확인하고 다음 이슈로 진행한다"
+          }
+        ],
+        "issue_updates": [
+          {
+            "issue_id": "I_space",
+            "status": "resolved",
+            "evidence": [
+              {
+                "kind": "quote",
+                "document_version": 2,
+                "quote": "이 방법을 우리 학교에서 실천 할 수 있다.",
+                "explanation": "전후 근거에 따라 상태를 갱신한다",
+                "scope": null
+              }
+            ],
+            "reason": "전후 근거에 따라 상태를 갱신한다",
+            "anchors": [
+              {
+                "document_version": 2,
+                "start": 235,
+                "end": 259,
+                "quote": "이 방법을 우리 학교에서 실천 할 수 있다."
+              }
+            ]
+          }
+        ],
+        "requirement_updates": [],
+        "new_or_remaining_issues": [],
+        "reconsideration": [],
+        "next_action": "stop",
+        "next_strategy_delta": {
+          "focus": [],
+          "stage": "micro",
+          "max_items": 1,
+          "effort_budget": 2,
+          "scaffold": "direct_task",
+          "remaining_turns": 0
+        },
+        "reason": "목표 반영을 확인하고 다음 이슈로 진행한다",
+        "stop_reason": "goals_met"
+      }
+    }
+  ],
+  "submissions": [
+    {
+      "revision": "학교 행사 때 일회용품을 줄이는 방법을 생각해 보았다. 나는 개인 컵을 가져오는 방법이 좋다고 생각한다.\n\n지난 축제에서 나는 친구와 함께 음료를 마셨다. 종이컵을 한 번 썼고, 행사가 끝난 뒤 쓰레기통에는 종이컵이 많았다. 같은 컵을 다시 쓰면 한 번 쓰고 버리는 컵이 줄어들기 때문에 개인 컵을 가져오자는 것이다.\n\n개인 컵을 씻을 수 있는 곳을 마련하면 다음 행사에도 쓸 수 있다. 씻는 일은 각자 맡으면 된다.\n\n이 방법을 우리 학교에서 실천 할수 있다."
+    },
+    {
+      "revision": "학교 행사 때 일회용품을 줄이는 방법을 생각해 보았다. 나는 개인 컵을 가져오는 방법이 좋다고 생각한다.\n\n지난 축제에서 나는 친구와 함께 음료를 마셨다. 종이컵을 한 번 썼고, 행사가 끝난 뒤 쓰레기통에는 종이컵이 많았다. 같은 컵을 다시 쓰면 한 번 쓰고 버리는 컵이 줄어들기 때문에 개인 컵을 가져오자는 것이다.\n\n개인 컵을 씻을 수 있는 곳을 마련하면 다음 행사에도 쓸 수 있다. 씻는 일은 각자 맡으면 된다.\n\n이 방법을 우리 학교에서 실천 할 수 있다."
+    }
+  ]
+}

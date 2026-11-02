@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "writing-feedback"
+version = "0.1.0"
+description = "LIFT: learning-oriented iterative writing feedback agents"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2.11,<3", "PyYAML>=6", "python-dotenv>=1"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+live = ["openai>=2.44,<3", "anthropic>=1,<2"]
+
+[project.scripts]
+writing-feedback = "writing_feedback.cli:main"
+writing-feedback-web = "writing_feedback.web:main"
+
+[tool.setuptools.package-data]
+writing_feedback = ["static/*", "static/assets/*", "resources/prompts/*.md", "resources/fixtures/*.json", "resources/configs/*.yaml", "_compat/provenance.json"]
+
+[tool.setuptools.packages.find]
+include = ["writing_feedback*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

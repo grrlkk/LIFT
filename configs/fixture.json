@@ -1,0 +1,5 @@
+{
+  "backend": "fixture",
+  "tools": "fixture",
+  "fixture_path": "writing_feedback/resources/fixtures/A.json"
+}

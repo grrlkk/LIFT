@@ -1,0 +1,224 @@
+{
+  "input": {
+    "sample_id": "synthetic_A",
+    "question": "학교의 일회용품 사용을 줄이기 위한 방안을 제안하고 그 이유를 설명하시오.",
+    "essay": "나는 학교 행사에서 개인 컵을 쓰자고 제안한다.\n\n지난 행사에서는 종이컵을 한 번 쓰고 버렸다. 개인 컵을 다시 쓰면 버리는 컵을 줄일 수 있다.\n\n컵을 씻는 자리를 마련하면 다음 행사에서도 사용 할 수 있다.",
+    "rubric_path": null,
+    "source": {
+      "data_origin": "synthetic",
+      "reference": "author-written fixture"
+    }
+  },
+  "calls": [
+    {
+      "role": "controller_initial",
+      "response": {
+        "requirements": [
+          {
+            "id": "R1",
+            "text": "제안과 이유를 설명한다",
+            "source_type": "question_explicit",
+            "source_quote": "방안을 제안하고 그 이유를 설명하시오.",
+            "source_reference": null,
+            "satisfaction": "met",
+            "evidence": [
+              {
+                "kind": "quote",
+                "document_version": 0,
+                "quote": "나는 학교 행사에서 개인 컵을 쓰자고 제안한다.",
+                "explanation": "원문의 확인 가능한 근거",
+                "scope": null
+              }
+            ]
+          }
+        ],
+        "support_profile": {
+          "explanation_style": "짧은 행동 중심 설명",
+          "preferred_scaffold": "direct_task",
+          "evidence": [
+            {
+              "kind": "quote",
+              "document_version": 0,
+              "quote": "나는 학교 행사에서 개인 컵을 쓰자고 제안한다.",
+              "explanation": "원문의 확인 가능한 근거",
+              "scope": null
+            }
+          ],
+          "uncertainty": "학년과 학생 의도는 추정하지 않음"
+        },
+        "strategy": {
+          "focus": [
+            "I_space"
+          ],
+          "stage": "micro",
+          "max_items": 2,
+          "effort_budget": 3,
+          "scaffold": "direct_task",
+          "max_turns": 4,
+          "remaining_turns": 4,
+          "plan_version": 1,
+          "decision_reason": "중요한 목표와 과제 부담을 먼저 살핀다."
+        },
+        "issues": [
+          {
+            "id": "I_space",
+            "title": "사용할의 띄어쓰기를 바로잡는다",
+            "category": "micro",
+            "document_version": 0,
+            "anchors": [
+              {
+                "document_version": 0,
+                "start": 83,
+                "end": 117,
+                "quote": "컵을 씻는 자리를 마련하면 다음 행사에서도 사용 할 수 있다."
+              }
+            ],
+            "evidence": [
+              {
+                "kind": "quote",
+                "document_version": 0,
+                "quote": "컵을 씻는 자리를 마련하면 다음 행사에서도 사용 할 수 있다.",
+                "explanation": "원문의 확인 가능한 근거",
+                "scope": null
+              }
+            ],
+            "target_outcome": "사용할의 띄어쓰기를 바로잡는다",
+            "requirement_ids": [],
+            "rubric_ids": [],
+            "severity": 1,
+            "effort": 1,
+            "depends_on": [],
+            "requires_student_input": false,
+            "status": "open",
+            "restructure": false,
+            "full_document_scope": false
+          }
+        ],
+        "strengths": [
+          {
+            "kind": "quote",
+            "document_version": 0,
+            "quote": "나는 학교 행사에서 개인 컵을 쓰자고 제안한다.",
+            "explanation": "스스로 제안을 적었다",
+            "scope": null
+          }
+        ],
+        "reason": "fixture로 만든 초기 판단; 실제 LLM 평가 아님"
+      }
+    },
+    {
+      "role": "feedback_propose",
+      "response": {
+        "new_issues": [],
+        "candidates": [
+          {
+            "candidate_id": "c1",
+            "issue_ids": [
+              "I_space"
+            ],
+            "action": "현재 글의 내용으로 목표를 해결한다",
+            "response_kind": "revision",
+            "target_outcome": "띄어쓰기를 바로잡는다",
+            "allowed_spans": [
+              {
+                "document_version": 0,
+                "start": 83,
+                "end": 117,
+                "quote": "컵을 씻는 자리를 마련하면 다음 행사에서도 사용 할 수 있다."
+              }
+            ],
+            "support_type": "direct_task",
+            "estimated_effort": 1
+          }
+        ],
+        "anchor_updates": []
+      }
+    },
+    {
+      "role": "feedback_render",
+      "response": {
+        "items": [
+          {
+            "candidate_id": "c1",
+            "student_message": "마지막 문장의 “사용 할”을 “사용할”로 붙여 써 보세요."
+          }
+        ]
+      }
+    },
+    {
+      "role": "controller_review",
+      "response": {
+        "assessments": [
+          {
+            "task_id": "t001-01",
+            "uptake": "applied",
+            "outcome": "resolved",
+            "before_evidence": [
+              {
+                "kind": "quote",
+                "document_version": 0,
+                "quote": "컵을 씻는 자리를 마련하면 다음 행사에서도 사용 할 수 있다.",
+                "explanation": "원문의 확인 가능한 근거",
+                "scope": null
+              }
+            ],
+            "after_evidence": [
+              {
+                "kind": "quote",
+                "document_version": 1,
+                "quote": "컵을 씻는 자리를 마련하면 다음 행사에서도 사용할 수 있다.",
+                "explanation": "목표 반영을 확인하고 다음 이슈로 진행한다",
+                "scope": null
+              }
+            ],
+            "meaning_or_authorship_concern": null,
+            "reason": "목표 반영을 확인하고 다음 이슈로 진행한다"
+          }
+        ],
+        "issue_updates": [
+          {
+            "issue_id": "I_space",
+            "status": "resolved",
+            "evidence": [
+              {
+                "kind": "quote",
+                "document_version": 1,
+                "quote": "컵을 씻는 자리를 마련하면 다음 행사에서도 사용할 수 있다.",
+                "explanation": "전후 근거에 따라 상태를 갱신한다",
+                "scope": null
+              }
+            ],
+            "reason": "전후 근거에 따라 상태를 갱신한다",
+            "anchors": [
+              {
+                "document_version": 1,
+                "start": 83,
+                "end": 116,
+                "quote": "컵을 씻는 자리를 마련하면 다음 행사에서도 사용할 수 있다."
+              }
+            ]
+          }
+        ],
+        "requirement_updates": [],
+        "new_or_remaining_issues": [],
+        "reconsideration": [],
+        "next_action": "stop",
+        "next_strategy_delta": {
+          "focus": [],
+          "stage": "micro",
+          "max_items": 1,
+          "effort_budget": 2,
+          "scaffold": "direct_task",
+          "remaining_turns": 0
+        },
+        "reason": "목표 반영을 확인하고 다음 이슈로 진행한다",
+        "stop_reason": "goals_met"
+      }
+    }
+  ],
+  "submissions": [
+    {
+      "revision": "나는 학교 행사에서 개인 컵을 쓰자고 제안한다.\n\n지난 행사에서는 종이컵을 한 번 쓰고 버렸다. 개인 컵을 다시 쓰면 버리는 컵을 줄일 수 있다.\n\n컵을 씻는 자리를 마련하면 다음 행사에서도 사용할 수 있다."
+    }
+  ]
+}

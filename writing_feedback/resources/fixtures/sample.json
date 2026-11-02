@@ -1,0 +1,10 @@
+{
+  "sample_id": "synthetic_A",
+  "question": "학교의 일회용품 사용을 줄이기 위한 방안을 제안하고 그 이유를 설명하시오.",
+  "essay": "나는 학교 행사에서 개인 컵을 쓰자고 제안한다.\n\n지난 행사에서는 종이컵을 한 번 쓰고 버렸다. 개인 컵을 다시 쓰면 버리는 컵을 줄일 수 있다.\n\n컵을 씻는 자리를 마련하면 다음 행사에서도 사용 할 수 있다.",
+  "rubric_path": null,
+  "source": {
+    "data_origin": "synthetic",
+    "reference": "author-written fixture"
+  }
+}
